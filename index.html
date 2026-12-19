@@ -11,8 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@500;600;700&display=swap"
-      rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@500;600;700&display=swap" rel="stylesheet">
 
 <style>
 
@@ -290,6 +289,7 @@ button:hover {
 
 /* MOBILE */
 @media (max-width: 500px) {
+
     .container {
         width: 94%;
         margin: 20px auto;
@@ -316,6 +316,10 @@ button:hover {
     button {
         width: 94%;
         font-size: 16px;
+    }
+
+    .secret-floating {
+        width: 58px;
     }
 }
 
@@ -376,6 +380,7 @@ function goHome() {
 function showInstagram() {
     app.innerHTML = `
         <div class="instagram-box">
+
             <div class="instagram-title">
                 Cafe Shelby
             </div>
@@ -391,6 +396,7 @@ function showInstagram() {
             <button class="back-button" onclick="goHome()">
                 ← بازگشت
             </button>
+
         </div>
     `;
 }
@@ -458,26 +464,28 @@ const menus = {
         ]
     },
 
+    /* SHAKES - ORIGINAL PRICES */
     shake: {
         title: "شیک و اسموتی",
         items: [
-            ["شیک پینات", "489,000"],
-            ["شیک لوتوس", "489,000"],
-            ["چیز شیک", "396,000"],
-            ["شیک شکلات", "396,000"],
-            ["منگونیت", "489,000"],
-            ["دراگون بری", "512,000"]
+            ["شیک پینات", "407,000"],
+            ["شیک لوتوس", "407,000"],
+            ["چیز شیک", "330,000"],
+            ["شیک شکلات", "330,000"],
+            ["منگونیت", "407,000"],
+            ["دراگون بری", "426,000"]
         ]
     },
 
+    /* MOCKTAILS - ORIGINAL PRICES */
     mocktail: {
         title: "ماکتل",
         items: [
-            ["شلبی", "528,000"],
-            ["پیچ دراگون", "423,000"],
-            ["بلوبار بری", "410,000"],
-            ["موهیتو", "357,000"],
-            ["لیموناد", "344,000"]
+            ["شلبی", "440,000"],
+            ["پیچ دراگون", "352,000"],
+            ["بلوبار بری", "341,000"],
+            ["موهیتو", "297,000"],
+            ["لیموناد", "286,000"]
         ]
     },
 
@@ -502,7 +510,7 @@ const menus = {
     afternoon: {
         title: "عصرانه",
         items: [
-            ["ساندویچ بیکن مرغ و پستو", "420,000"],
+            ["ساندویچ بیکن مرغ و پستو", "380,000"],
             ["ساندویچ بیکن گوشت و گودا", "360,000"]
         ]
     }
@@ -583,6 +591,7 @@ let builder = {
 
 /* START BUILDER */
 function startBuilder() {
+
     builder = {
         base: "",
         mood: "",
